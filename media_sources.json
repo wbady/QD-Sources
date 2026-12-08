@@ -1,0 +1,690 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "sources": [
+    {
+      "key": "builtin_dytt",
+      "name": "电影天堂",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_lzi",
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_ffzy",
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_guangsu",
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_bfzy",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_dbzy",
+      "name": "豆瓣资源",
+      "url": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_hongniuzy",
+      "name": "紅牛資源",
+      "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_liangzi",
+      "name": "量子資源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kaifangdy",
+      "name": "開放電影",
+      "url": "http://vod-demo.onrender.com/pubdovod.php",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_youzazyku",
+      "name": "优质资源库",
+      "url": "http://api.1080zyku.com/inc/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_39ys",
+      "name": "39影視",
+      "url": "http://39kan.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tiantang",
+      "name": "天堂资源",
+      "url": "http://vipmv.cc/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_lehuoys",
+      "name": "乐活影视",
+      "url": "http://lehootv.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tangrenjie",
+      "name": "唐人街",
+      "url": "http://tangrenjie.tv/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kudian",
+      "name": "酷点资源",
+      "url": "http://api.kuapi.cc/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_wolong",
+      "name": "卧龙资源",
+      "url": "http://collect.wolongzyw.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kudian10",
+      "name": "酷点资源",
+      "url": "http://kudian10.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tangrenjie_xm",
+      "name": "唐人街",
+      "url": "http://tangrenjie.tv/api.php/provide/vod/at/xm",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_senlin",
+      "name": "森林资源",
+      "url": "http://slapibf.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_yingku",
+      "name": "影库资源网",
+      "url": "http://api.ykapi.net/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kuaiche",
+      "name": "快车资源",
+      "url": "http://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tantan",
+      "name": "探探资源",
+      "url": "http://apittzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_shandian_m3u8",
+      "name": "閃電資源",
+      "url": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_jinying",
+      "name": "金鹰资源",
+      "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_guangsu_m3u8",
+      "name": "光速资源",
+      "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_aosika",
+      "name": "奥斯卡资源网",
+      "url": "http://aosikazy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_laoya",
+      "name": "老鸭资源采集",
+      "url": "http://api.apilyzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_uku",
+      "name": "U酷资源",
+      "url": "http://api.ukuapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_beidouxing",
+      "name": "北斗星资源",
+      "url": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_yinghua",
+      "name": "樱花资源网",
+      "url": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_shandian",
+      "name": "闪电资源",
+      "url": "http://sdzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_feisu",
+      "name": "飞速资源",
+      "url": "http://feisuzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kuaibo",
+      "name": "快播资源",
+      "url": "http://www.kuaibozy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_baidu",
+      "name": "百度资源",
+      "url": "http://api.apibdzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_aidan",
+      "name": "艾旦影视",
+      "url": "http://lovedan.net/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_piaohua",
+      "name": "飘花电影",
+      "url": "http://www.zzrhgg.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_wangmin",
+      "name": "网民电影",
+      "url": "http://prinevillesda.org/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_siwa",
+      "name": "丝袜资源",
+      "url": "http://siwazyw.cc/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tiankong",
+      "name": "天空資源",
+      "url": "http://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_haiwaikan",
+      "name": "海外看資源",
+      "url": "http://haiwaikan.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_haiwaikan_2",
+      "name": "海外看",
+      "url": "https://haiwaikan.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_360",
+      "name": "360",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_heimuer",
+      "name": "黑木耳",
+      "url": "https://www.heimuer.tv/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_citong",
+      "name": "刺桐",
+      "url": "http://ys9.cttv.vip/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_guanwang",
+      "name": "官网",
+      "url": "http://gwcms.cttv.vip/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_yeyu",
+      "name": "业余",
+      "url": "https://yyff.540734621.xyz/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_huaweiba",
+      "name": "华为吧",
+      "url": "https://hw8.live/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_xiaohuangren",
+      "name": "小黄人",
+      "url": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_niuniu",
+      "name": "牛牛",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_yaya",
+      "name": "丫丫",
+      "url": "https://cj.yayazy.net/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_uku_2",
+      "name": "U酷",
+      "url": "https://api.ukuapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_haohua",
+      "name": "豪华",
+      "url": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_jisu",
+      "name": "极速",
+      "url": "https://jszyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_sijiu",
+      "name": "四九",
+      "url": "https://49zyw.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_suoni",
+      "name": "索尼",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_ikun",
+      "name": "ikun",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_feifan",
+      "name": "非凡",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_hongniu",
+      "name": "红牛",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_feisu_2",
+      "name": "飞速",
+      "url": "https://www.feisuzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kuaikan",
+      "name": "快看",
+      "url": "https://www.kuaikan-api.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_xiongzhang",
+      "name": "熊掌",
+      "url": "https://xzcjz.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kuaiche_2",
+      "name": "快车",
+      "url": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_yinghua_2",
+      "name": "樱花",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_wolong_2",
+      "name": "卧龙",
+      "url": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_piaohua_2",
+      "name": "飘花",
+      "url": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tianyi",
+      "name": "天翼",
+      "url": "https://www.911ysw.top/tianyi.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_huya",
+      "name": "虎牙",
+      "url": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_baidu_2",
+      "name": "百度",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_piaoling",
+      "name": "飘零",
+      "url": "https://p2100.net/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_wujin",
+      "name": "无尽",
+      "url": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_subo",
+      "name": "速博",
+      "url": "https://subocaiji.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_modu",
+      "name": "魔都",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_zuida",
+      "name": "最大",
+      "url": "http://zuidazy.me/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_qihu",
+      "name": "奇虎",
+      "url": "https://caiji.qhzyapi.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_xinlang",
+      "name": "新浪",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_kuaiyun",
+      "name": "快云",
+      "url": "https://www.kuaiyunzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    }
+  ]
+}
