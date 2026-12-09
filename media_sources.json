@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": [
     {
       "key": "builtin_dytt",
@@ -681,6 +681,42 @@
       "key": "builtin_kuaiyun",
       "name": "快云",
       "url": "https://www.kuaiyunzy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_tianya",
+      "name": "天涯影视",
+      "url": "https://tyyszy.com/api.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_xkyk4k",
+      "name": "星光4K",
+      "url": "https://xkykmovie.com/api/maccms",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_jianan",
+      "name": "建安采集",
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "detail": null,
+      "isAdult": false,
+      "enabled": true,
+      "origin": "builtin"
+    },
+    {
+      "key": "builtin_jinchan",
+      "name": "金蝉采集",
+      "url": "https://zy.jinchancaiji.com/api.php/provide/vod",
       "detail": null,
       "isAdult": false,
       "enabled": true,
