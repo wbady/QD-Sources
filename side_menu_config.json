@@ -1,0 +1,12 @@
+{
+  "version": "0.1",
+  "defaultPage": "media",
+  "items": [
+    { "key": "home",  "title": "主目录", "symbol": "house.fill" },
+    { "key": "apps",  "title": "应用",   "symbol": "square.grid.2x2.fill" },
+    { "key": "music", "title": "音乐",   "symbol": "music.note" },
+    { "key": "media", "title": "影视",   "symbol": "tv.and.hifispeaker.fill" },
+    { "key": "more",  "title": "彩票",   "symbol": "ticket.fill" }
+  ],
+  "notice": null
+}
