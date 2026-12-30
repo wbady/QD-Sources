@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "defaultPage": "media",
   "items": [
     { "key": "home",  "title": "主目录", "symbol": "house.fill" },
@@ -8,5 +8,9 @@
     { "key": "media", "title": "影视",   "symbol": "tv.and.hifispeaker.fill" },
     { "key": "more",  "title": "彩票",   "symbol": "ticket.fill" }
   ],
-  "notice": null
+  "notice": {
+    "type": "announcement",
+    "title": "功能更新",
+    "message": "快捷菜单已支持远程配置，可在左侧菜单查看最新入口。"
+  }
 }
